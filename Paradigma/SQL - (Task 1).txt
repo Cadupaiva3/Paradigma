@@ -1,0 +1,11 @@
+﻿SELECT d.Nome  AS Departamento,
+       p.Nome  AS Pessoa,
+       p.Salario
+FROM Pessoa p
+JOIN Departamento d ON d.Id = p.DepId
+GROUP BY d.Nome, p.Nome, p.Salario, p.DepId
+HAVING p.Salario = (
+  SELECT MAX(p2.Salario)
+  FROM Pessoa p2
+  WHERE p2.DepId = p.DepId
+);

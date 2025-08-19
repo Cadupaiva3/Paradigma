@@ -1,0 +1,54 @@
+
+
+# Arquivos do sistema operacional macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.vs/
+
+# Icon files
+Icon
+Icon\r
+
+# macOS resource forks
+._*
+
+# Arquivos do .NET
+logs/
+bin/
+obj/
+*.user
+*.rsuser
+*.suo
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# Diretório de pacotes NuGet baixados
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+
+# Arquivos de log e temporários
+*.log
+*.tlog
+*.ide
+
+# Configurações específicas do Rider/JetBrains
+.idea/
+*.sln.iml
+
+# Configurações do Visual Studio Code
+.vscode/
+
+# Arquivos de configuração local
+appsettings.Development.json
+appsettings.Local.json
+
+# Arquivos temporários e cache
+!.gitkeep
+*.swp
+*.tmp
+
